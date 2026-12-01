@@ -1,0 +1,20 @@
+# 환경 변수 및 민감 정보
+.env
+.env.*
+!.env.example
+
+# 인증서 및 개인 키
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+
+# 비밀번호 및 자격 증명 파일
+*secret*
+*secrets*
+*credential*
+*credentials*
+*.secret
